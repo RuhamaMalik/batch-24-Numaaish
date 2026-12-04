@@ -42,7 +42,7 @@
 // let isFound = false;
 
 // for (let i = 0; i <= cities.length - 1; i++) {
-//     if (userCity === cities[i]) {
+//     if (userCity.toLowerCase() === cities[i].toLowerCase()) {
 //         isFound = true;
 //         console.log("Order placed!");
 //         break;
